@@ -1,0 +1,1 @@
+Extract this ZIP. In GitHub repository root, upload the extracted files and folders (not the ZIP). Keep paths intact. Commit changes to main. Check homepage and cad-projects/. Existing files not in the update ZIP should be retained. The complete website ZIP is a backup of the supplied repository with these updates.
