@@ -1,0 +1,3 @@
+Workshop palette update
+Warm paper #F5F3EE; forest #416451; text #252C29; CAD satin slate #697D87, metal 0.35, roughness 0.55.
+Upload all files from the update ZIP to the repository root, maintaining directories. Commit changes. No files need deletion. Original FreeCAD files and PNG previews are unchanged.
