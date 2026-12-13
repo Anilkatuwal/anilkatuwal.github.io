@@ -1,0 +1,150 @@
+﻿Configuration,Object_ID,Component,Quantity_per_configuration,Material_assumption,Volume_mm3,Estimated_mass_kg,Moves_with_carrier,Release_status
+PCB,Body,03 locating  Pin A,1,"Steel; density assumption, grade TBD",692.198,0.005434,no,Concept / review only
+PCB,Body001,01 Workpiece carrier,1,"Aluminium; density assumption, grade TBD",325061.128,0.877665,yes,Concept / review only
+PCB,Body002,02 Station docking base,1,"Aluminium; density assumption, grade TBD",748200.137,2.02014,no,Concept / review only
+PCB,Body003,03 locating  Pin B,1,"Steel; density assumption, grade TBD",692.198,0.005434,no,Concept / review only
+PCB,Body004,05Swing Arm Left,1,"Aluminium; density assumption, grade TBD",4924.158,0.013295,no,Concept / review only
+PCB,Body005,05Swing Arm right,1,"Aluminium; density assumption, grade TBD",4924.158,0.013295,no,Concept / review only
+PCB,Body006,Swing Arm Rear,1,"Aluminium; density assumption, grade TBD",3964.158,0.010703,no,Concept / review only
+PCB,Body007,pivot screw left,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+PCB,Body008,pivot screw right,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+PCB,Body009,pivot screw rear,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+PCB,Body010,Pressure screw left,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+PCB,Body011,Pressure screw Right,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+PCB,Body012,Pressure screw Rear,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+PCB,Body013,contact pad left,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+PCB,Body014,contact pad right,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+PCB,Body015,contact pad rear,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+PCB,Body016,17_Human_Handle_Front,1,"Aluminium; density assumption, grade TBD",93492.845,0.252431,yes,Concept / review only
+PCB,Body017,17_Human_Handle_rear,1,"Aluminium; density assumption, grade TBD",93492.845,0.252431,yes,Concept / review only
+PCB,Body018,19 Handle screw 01,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,Body019,19 Handle screw 002,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,Body020,19 Handle screw 003,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,Body021,19 Handle screw 004,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,Body026,Fixture_Base_PCB,1,"Aluminium; density assumption, grade TBD",136649.895,0.368955,yes,Concept / review only
+PCB,Body029,Dummy_PCB,1,"FR4-equivalent proxy, dummy PCB",21328.528,0.039458,yes,Concept / review only
+PCB,Body030,pcb m3 screw 01,1,"Steel; density assumption, grade TBD",88.848,0.000697,yes,Concept / review only
+PCB,Body031,pcb m3 screw 002,1,"Steel; density assumption, grade TBD",88.848,0.000697,yes,Concept / review only
+PCB,Body032,pcb m3 screw 003,1,"Steel; density assumption, grade TBD",88.848,0.000697,yes,Concept / review only
+PCB,Body033,pcb m3 screw 004,1,"Steel; density assumption, grade TBD",88.848,0.000697,yes,Concept / review only
+PCB,Body034,Carrier sensor bracket base,1,"Aluminium; density assumption, grade TBD",7782.869,0.021014,no,Concept / review only
+PCB,Body035,carrier presence sensor,1,Purchased item / dummy / equipment envelope; mass not assigned,804.248,,no,Concept / review only
+PCB,Body036,Sensor_Bracket_Screw_01,1,"Steel; density assumption, grade TBD",342.104,0.002686,no,Concept / review only
+PCB,Body037,Sensor_Bracket_Screw_002,1,"Steel; density assumption, grade TBD",342.104,0.002686,no,Concept / review only
+PCB,Body038,Production_Status_Base,1,"Aluminium; density assumption, grade TBD",5165.123,0.013946,yes,Concept / review only
+PCB,Body039,Production_Status_Dial,1,"Aluminium; density assumption, grade TBD",2215.734,0.005982,yes,Concept / review only
+PCB,Body040,Status m3 screw 01,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+PCB,Body041,Status m3 screw 002,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+PCB,Body042,Status m3 screw 003,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+PCB,FixtureMountScrew01,Fixture_Mount_Screw_01,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,FixtureMountScrew02,Fixture_Mount_Screw_02,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,FixtureMountScrew03,Fixture_Mount_Screw_03,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,FixtureMountScrew04,Fixture_Mount_Screw_04,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+PCB,V12_Sensor_Retainer_Placeholder,V12_Sensor_Retainer_Placeholder,1,"Steel; density assumption, grade TBD",23.9,0.000188,no,Concept / review only
+Control module,Body,03 locating  Pin A,1,"Steel; density assumption, grade TBD",692.198,0.005434,no,Concept / review only
+Control module,Body001,01 Workpiece carrier,1,"Aluminium; density assumption, grade TBD",325061.128,0.877665,yes,Concept / review only
+Control module,Body002,02 Station docking base,1,"Aluminium; density assumption, grade TBD",748200.137,2.02014,no,Concept / review only
+Control module,Body003,03 locating  Pin B,1,"Steel; density assumption, grade TBD",692.198,0.005434,no,Concept / review only
+Control module,Body004,05Swing Arm Left,1,"Aluminium; density assumption, grade TBD",4924.158,0.013295,no,Concept / review only
+Control module,Body005,05Swing Arm right,1,"Aluminium; density assumption, grade TBD",4924.158,0.013295,no,Concept / review only
+Control module,Body006,Swing Arm Rear,1,"Aluminium; density assumption, grade TBD",3964.158,0.010703,no,Concept / review only
+Control module,Body007,pivot screw left,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+Control module,Body008,pivot screw right,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+Control module,Body009,pivot screw rear,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+Control module,Body010,Pressure screw left,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+Control module,Body011,Pressure screw Right,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+Control module,Body012,Pressure screw Rear,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+Control module,Body013,contact pad left,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+Control module,Body014,contact pad right,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+Control module,Body015,contact pad rear,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+Control module,Body016,17_Human_Handle_Front,1,"Aluminium; density assumption, grade TBD",93492.845,0.252431,yes,Concept / review only
+Control module,Body017,17_Human_Handle_rear,1,"Aluminium; density assumption, grade TBD",93492.845,0.252431,yes,Concept / review only
+Control module,Body018,19 Handle screw 01,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,Body019,19 Handle screw 002,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,Body020,19 Handle screw 003,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,Body021,19 Handle screw 004,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,Body034,Carrier sensor bracket base,1,"Aluminium; density assumption, grade TBD",7782.869,0.021014,no,Concept / review only
+Control module,Body035,carrier presence sensor,1,Purchased item / dummy / equipment envelope; mass not assigned,804.248,,no,Concept / review only
+Control module,Body036,Sensor_Bracket_Screw_01,1,"Steel; density assumption, grade TBD",342.104,0.002686,no,Concept / review only
+Control module,Body037,Sensor_Bracket_Screw_002,1,"Steel; density assumption, grade TBD",342.104,0.002686,no,Concept / review only
+Control module,Body038,Production_Status_Base,1,"Aluminium; density assumption, grade TBD",5165.123,0.013946,yes,Concept / review only
+Control module,Body039,Production_Status_Dial,1,"Aluminium; density assumption, grade TBD",2215.734,0.005982,yes,Concept / review only
+Control module,Body040,Status m3 screw 01,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+Control module,Body041,Status m3 screw 002,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+Control module,Body042,Status m3 screw 003,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+Control module,FixtureMountScrew01,Fixture_Mount_Screw_01,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,FixtureMountScrew02,Fixture_Mount_Screw_02,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,FixtureMountScrew03,Fixture_Mount_Screw_03,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,FixtureMountScrew04,Fixture_Mount_Screw_04,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Control module,V12_Sensor_Retainer_Placeholder,V12_Sensor_Retainer_Placeholder,1,"Steel; density assumption, grade TBD",23.9,0.000188,no,Concept / review only
+Control module,Body027,Fixture_Base_Control_Module,1,"Aluminium; density assumption, grade TBD",134320.121,0.362664,yes,Concept / review only
+Control module,V12_Dummy_Control_Module,V12_Dummy_Control_Module,1,Purchased item / dummy / equipment envelope; mass not assigned,257681.914,,yes,Concept / review only
+Control module,V12_Module_Screw_1,V12_Module_Screw_1,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Control module,V12_Module_Screw_2,V12_Module_Screw_2,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Control module,V12_Module_Screw_3,V12_Module_Screw_3,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Control module,V12_Module_Screw_4,V12_Module_Screw_4,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Industrial sensor,Body,03 locating  Pin A,1,"Steel; density assumption, grade TBD",692.198,0.005434,no,Concept / review only
+Industrial sensor,Body001,01 Workpiece carrier,1,"Aluminium; density assumption, grade TBD",325061.128,0.877665,yes,Concept / review only
+Industrial sensor,Body002,02 Station docking base,1,"Aluminium; density assumption, grade TBD",748200.137,2.02014,no,Concept / review only
+Industrial sensor,Body003,03 locating  Pin B,1,"Steel; density assumption, grade TBD",692.198,0.005434,no,Concept / review only
+Industrial sensor,Body004,05Swing Arm Left,1,"Aluminium; density assumption, grade TBD",4924.158,0.013295,no,Concept / review only
+Industrial sensor,Body005,05Swing Arm right,1,"Aluminium; density assumption, grade TBD",4924.158,0.013295,no,Concept / review only
+Industrial sensor,Body006,Swing Arm Rear,1,"Aluminium; density assumption, grade TBD",3964.158,0.010703,no,Concept / review only
+Industrial sensor,Body007,pivot screw left,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+Industrial sensor,Body008,pivot screw right,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+Industrial sensor,Body009,pivot screw rear,1,"Steel; density assumption, grade TBD",789.325,0.006196,no,Concept / review only
+Industrial sensor,Body010,Pressure screw left,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+Industrial sensor,Body011,Pressure screw Right,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+Industrial sensor,Body012,Pressure screw Rear,1,"Steel; density assumption, grade TBD",1510.045,0.011854,no,Concept / review only
+Industrial sensor,Body013,contact pad left,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+Industrial sensor,Body014,contact pad right,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+Industrial sensor,Body015,contact pad rear,1,Elastomer; density assumption,157.08,0.000173,no,Concept / review only
+Industrial sensor,Body016,17_Human_Handle_Front,1,"Aluminium; density assumption, grade TBD",93492.845,0.252431,yes,Concept / review only
+Industrial sensor,Body017,17_Human_Handle_rear,1,"Aluminium; density assumption, grade TBD",93492.845,0.252431,yes,Concept / review only
+Industrial sensor,Body018,19 Handle screw 01,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,Body019,19 Handle screw 002,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,Body020,19 Handle screw 003,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,Body021,19 Handle screw 004,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,Body034,Carrier sensor bracket base,1,"Aluminium; density assumption, grade TBD",7782.869,0.021014,no,Concept / review only
+Industrial sensor,Body035,carrier presence sensor,1,Purchased item / dummy / equipment envelope; mass not assigned,804.248,,no,Concept / review only
+Industrial sensor,Body036,Sensor_Bracket_Screw_01,1,"Steel; density assumption, grade TBD",342.104,0.002686,no,Concept / review only
+Industrial sensor,Body037,Sensor_Bracket_Screw_002,1,"Steel; density assumption, grade TBD",342.104,0.002686,no,Concept / review only
+Industrial sensor,Body038,Production_Status_Base,1,"Aluminium; density assumption, grade TBD",5165.123,0.013946,yes,Concept / review only
+Industrial sensor,Body039,Production_Status_Dial,1,"Aluminium; density assumption, grade TBD",2215.734,0.005982,yes,Concept / review only
+Industrial sensor,Body040,Status m3 screw 01,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+Industrial sensor,Body041,Status m3 screw 002,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+Industrial sensor,Body042,Status m3 screw 003,1,"Steel; density assumption, grade TBD",98.666,0.000775,yes,Concept / review only
+Industrial sensor,FixtureMountScrew01,Fixture_Mount_Screw_01,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,FixtureMountScrew02,Fixture_Mount_Screw_02,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,FixtureMountScrew03,Fixture_Mount_Screw_03,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,FixtureMountScrew04,Fixture_Mount_Screw_04,1,"Steel; density assumption, grade TBD",271.911,0.002134,yes,Concept / review only
+Industrial sensor,V12_Sensor_Retainer_Placeholder,V12_Sensor_Retainer_Placeholder,1,"Steel; density assumption, grade TBD",23.9,0.000188,no,Concept / review only
+Industrial sensor,Body028,Fixture_Base_Sensor,1,"Aluminium; density assumption, grade TBD",134320.121,0.362664,yes,Concept / review only
+Industrial sensor,V12_Dummy_Sensor_Product,V12_Dummy_Sensor_Product,1,Purchased item / dummy / equipment envelope; mass not assigned,101292.801,,yes,Concept / review only
+Industrial sensor,V12_Sensor_Screw_1,V12_Sensor_Screw_1,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Industrial sensor,V12_Sensor_Screw_2,V12_Sensor_Screw_2,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Industrial sensor,V12_Sensor_Screw_3,V12_Sensor_Screw_3,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Industrial sensor,V12_Sensor_Screw_4,V12_Sensor_Screw_4,1,"Steel; density assumption, grade TBD",239.468,0.00188,yes,Concept / review only
+Pickup tool concept,Body022,19 Robot gripper bridge,1,"Aluminium; density assumption, grade TBD",303294.956,0.818896,no,Concept / review only
+Pickup tool concept,Body023,20 Robot mounting flang,1,"Aluminium; density assumption, grade TBD",37463.492,0.101151,no,Concept / review only
+Pickup tool concept,Body024,21 Robot jaw front,1,"Aluminium; density assumption, grade TBD",39029.466,0.10538,no,Concept / review only
+Pickup tool concept,Body025,21 Robot jaw rear,1,"Aluminium; density assumption, grade TBD",39029.466,0.10538,no,Concept / review only
+Production equipment envelopes,Body043,Factory Floor,1,Purchased item / dummy / equipment envelope; mass not assigned,450000000.0,,no,Concept / review only
+Production equipment envelopes,Body044,Station A Assembly Table,1,Purchased item / dummy / equipment envelope; mass not assigned,27904000.0,,no,Concept / review only
+Production equipment envelopes,Body045,Station B Robot Table,1,Purchased item / dummy / equipment envelope; mass not assigned,27904000.0,,no,Concept / review only
+Production equipment envelopes,Body046,Station C Testing table,1,Purchased item / dummy / equipment envelope; mass not assigned,27904000.0,,no,Concept / review only
+Production equipment envelopes,Body047,Station D Inspection Table,1,Purchased item / dummy / equipment envelope; mass not assigned,27904000.0,,no,Concept / review only
+Production equipment envelopes,Body048,Assembly_Component_Bin_01,1,Purchased item / dummy / equipment envelope; mass not assigned,267500.0,,no,Concept / review only
+Production equipment envelopes,Body049,Assembly_Component_Bin_02,1,Purchased item / dummy / equipment envelope; mass not assigned,267500.0,,no,Concept / review only
+Production equipment envelopes,Body050,Robot_Mounting_Pedestal,1,Purchased item / dummy / equipment envelope; mass not assigned,1514247.659,,no,Concept / review only
+Production equipment envelopes,Body051,Robot Shoulder Column,1,Purchased item / dummy / equipment envelope; mass not assigned,890641.517,,no,Concept / review only
+Production equipment envelopes,Body052,Robot Arm 01,1,Purchased item / dummy / equipment envelope; mass not assigned,656566.371,,no,Concept / review only
+Production equipment envelopes,Body053,Robot Elbow joint,1,Purchased item / dummy / equipment envelope; mass not assigned,452389.342,,no,Concept / review only
+Production equipment envelopes,Body054,Robot Arm 02,1,Purchased item / dummy / equipment envelope; mass not assigned,485707.963,,no,Concept / review only
+Production equipment envelopes,Body055,Robot Wrist Joint,1,Purchased item / dummy / equipment envelope; mass not assigned,153938.04,,no,Concept / review only
+Production equipment envelopes,Body056,Robot Automatic screwdriver,1,Purchased item / dummy / equipment envelope; mass not assigned,267098.207,,no,Concept / review only
+Production equipment envelopes,Body057,Functional_Test_Unit,1,Purchased item / dummy / equipment envelope; mass not assigned,3497853.982,,no,Concept / review only
+Production equipment envelopes,Body058,Functional Test Display,1,Purchased item / dummy / equipment envelope; mass not assigned,95000.0,,no,Concept / review only
+Production equipment envelopes,Body059,Inspection Camera Stand,1,Purchased item / dummy / equipment envelope; mass not assigned,912000.0,,no,Concept / review only
+Production equipment envelopes,Body060,Inspection Camera Housing,1,Purchased item / dummy / equipment envelope; mass not assigned,179536.46,,no,Concept / review only
+Production equipment envelopes,Body061,Inspection Camera lens,1,Purchased item / dummy / equipment envelope; mass not assigned,16084.954,,no,Concept / review only
