@@ -5,3 +5,20 @@
 
 /* Workshop palette: warm paper, muted forest, satin slate. */
 body{color-scheme:light} .eyebrow{letter-spacing:.07em;text-transform:none} .viewer{background-size:32px 32px} .btn:focus-visible,button:focus-visible,a:focus-visible{outline-offset:3px} @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* CADMentor AI featured product section */
+.cadmentor{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(230px,.65fr);gap:clamp(24px,5vw,64px);align-items:center;margin:36px auto;padding:clamp(24px,4vw,48px);background:#fff;border:1px solid var(--line);border-top:4px solid #416451}
+.cadmentor h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.045em;margin:8px 0}
+.cadmentor-role{font-weight:650;color:#416451;margin:0 0 18px}
+.cadmentor-role span{padding:0 5px;color:var(--muted)}
+.cadmentor-lead{font-size:clamp(18px,2.2vw,23px);line-height:1.4;font-weight:650;color:#29332f;max-width:680px}
+.cadmentor-tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.cadmentor-tags span{font-size:12px;padding:8px 11px;border:1px solid var(--line);border-radius:3px;color:#465c50;background:#f5f3ee}
+.cadmentor-note{font-size:12px;color:var(--muted);max-width:680px;margin-top:18px}
+.cadmentor-mark{min-height:270px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:28px;background:#e8e9e3;border:1px solid #d9ddd5;color:#252c29}
+.cadmentor-symbol{font-size:62px;font-weight:750;letter-spacing:-.08em;line-height:1;color:#416451;margin-bottom:28px}
+.cadmentor-symbol span{font-size:22px;letter-spacing:.02em;margin-left:5px;color:#697d87}
+.cadmentor-mark .eyebrow{margin-bottom:10px}
+.cadmentor-mark strong{font-size:22px;letter-spacing:-.03em}
+.cadmentor-mark>span{font-size:12px;color:#58635d;margin-top:8px}
+@media(max-width:720px){.cadmentor{grid-template-columns:1fr}.cadmentor-mark{min-height:190px}.cadmentor-symbol{font-size:50px;margin-bottom:18px}}
